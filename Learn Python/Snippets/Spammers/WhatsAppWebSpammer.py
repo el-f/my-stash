@@ -1,6 +1,7 @@
 from selenium import webdriver
 from time import sleep
 
+# Made By XXXXXXXXXXXXXXXX (github.com/XXXXXXXXX)
 
 class WhatsAppSpammer:
     type_tab = None
