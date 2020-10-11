@@ -3,6 +3,7 @@ from time import sleep
 
 # Made By XXXXXXXXXXXXXXXX (github.com/XXXXXXXXX)
 
+
 class WhatsAppSpammer:
     type_tab = None
     enter_button = None
