@@ -17,6 +17,7 @@ public class Program {
     public static final String DEFAULT_OUTPUT_FILE_PATH = PROJECT_DIR + "output.txt";
 
     private static JFileChooser jfc;
+
     //We may not use the FC at all, and this makes the startup quicker.
     private static void checkInitFC() {
         if (jfc == null) {
@@ -43,6 +44,7 @@ public class Program {
             System.out.println("3) Print The Results In Console (may not print all for very large outputs)");
             System.out.println("4) Process Another File");
             System.out.println("5) Change How The Output Looks");
+            System.out.println("6) Toggle Automatic Output File Opening");
             System.out.println("\n0) Exit Program");
             choice = scanner.nextInt();
             switch (choice) {
@@ -81,6 +83,20 @@ public class Program {
                             break;
                         case 2:
                             MyLinkedList.breakOutputLine = true;
+                            break;
+                        default:
+                            System.out.println("Invalid Input!");
+                    }
+                    break;
+                case 6:
+                    System.out.println("1) Automatically Open The Outfile");
+                    System.out.println("2) Don't Automatically Open The Outfile");
+                    switch (scanner.nextInt()) {
+                        case 1:
+                            ConcordanceProcessor.autoOpenOutput = true;
+                            break;
+                        case 2:
+                            ConcordanceProcessor.autoOpenOutput = false;
                             break;
                         default:
                             System.out.println("Invalid Input!");
