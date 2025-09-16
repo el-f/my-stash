@@ -1,6 +1,6 @@
 # CS-Material-And-Snippets
 
-Collection of computer science related projects / tutorials / courses, general code examples / snippets / solutions.
+A collection of projects / tutorials / courses, general code examples / snippets / solutions.
 
 __Projects included in this repository__:
 
