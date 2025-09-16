@@ -1,5 +1,3 @@
-# CS-Material-And-Snippets
-
 A collection of projects / tutorials / courses, general code examples / snippets / solutions.
 
 __Projects included in this repository__:
